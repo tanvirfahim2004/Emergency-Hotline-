@@ -5,22 +5,38 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Emergency Hotline</title>
+    <!-- google fonts link -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
     <!-- daisy cdn -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- tailwind css -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        hind: ['"Hind Madurai"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
     <!-- font awesome cdn -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 
-<body>
+<body class="font-hind">
     <!-- nav bar -->
-    <div class="border-2 border-red-500 w-[920px] h-[100px] flex justify-between items-center bg-[#ffffff] p-16">
+    <div class="h-[100px] flex justify-between items-center bg-[#ffffff] p-16">
         <div class="flex">
             <img class="h-[50px]" src="./assets/logo.png" alt="">
-            <div class="ml-3 text-[#006747] font-extrabold">
+            <div class="ml-3 text-[#006747] font-extrabold text-xl">
                 <h1>Emergency</h1>
                 <h1>Service</h1>
             </div>
@@ -28,324 +44,317 @@
         <div class="flex justify-around items-center">
             <div class="w-[130px] h-14 flex justify-center bg-[#41ff6b1a] rounded-3xl items-center gap-3">
                 <div>
-                    <h1><span>0</span></h1>
+                    <h1 class="font-bold"><span>0</span></h1>
                 </div>
                 <img class="h-[20px]" src="./assets/heart.png" alt="">
             </div>
             <div class="w-[130px] h-14 flex justify-center bg-[#41ff6b1a] rounded-3xl items-center gap-3">
                 <div>
-                    <h1><span>0</span></h1>
+                    <h1 class="font-bold"><span>100</span></h1>
                 </div>
                 <img class="h-[20px]" src="./assets/coin.png" alt="">
             </div>
             <div class="w-[130px] h-14 bg-[#00a63e] rounded-3xl flex justify-center items-center gap-3">
-                <h1><span class="text-white">0</span></h1>
+                <h1><span class="text-white">2</span></h1>
                 <div class="text-white">copy</div>
             </div>
         </div>
     </div>
     <!-- hero section -->
     <div
-        class="border-2 border-red-500 w-[920px] h-[240px] text-center bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223] flex flex-col justify-center items-center">
+        class="h-[240px] text-center bg-gradient-to-r from-[#013223] via-[#006747] to-[#013223] flex flex-col justify-center items-center">
         <img class="h-[92px] w-[92px] " src="./assets/logo-dark.png" alt="">
         <div class="text-white">
             <h1 class="text-4xl">Emergency Service Directory</h1>
-            <p class="text-xl">Government Emergency Services at Your Fingertip – A Project by Government of the People’s
+            <p class="text-xl mt-3">Government Emergency Services at Your Fingertip – A Project by Government of the
+                People’s
                 Republic of Bangladesh</p>
         </div>
     </div>
     <!-- main section -->
-    <div class="border-2 border-red-500 w-[1920px] h-[1140px] p-[134px] bg-[#f5fff6] grid grid-cols-4 gap-6">
+    <div class="bg-[#f5fff6] grid grid-cols-4 gap-8 px-[60px] py-[48px]">
         <!-- card no-1 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">National Emergency Number</h1>
+                <p class="text-xl">National Emergency</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">999</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">All</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
+                </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
+                </div>
+            </div>
+        </div>
         <!-- card no-2 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/police.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">Police Helpline Number</h1>
+                <p class="text-xl">Police</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">999</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
+                </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
+                </div>
+            </div>
+        </div>
         <!-- card no-3 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/fire-service.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
-        <!-- card no-4 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">Fire Service Number</h1>
+                <p class="text-xl">Fire Service</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">999</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Fire</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
                 </div>
             </div>
+        </div>
+        <!-- card no-4 :History -->
+        <div class="History w-[400px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)] grid row-span-3">
+            <div class="flex justify-between items-center w-[352px] h-[52px] text-xl">
+                <div class="flex items-center">
+                    <i class="fa-regular fa-clock"></i>
+                    <div>
+                        <h1 class="ml-1 font-semibold">Call History</h1>
+                    </div>
+                </div>
+                <div class="bg-[#00a63e] rounded-3xl w-[114px] h-[52px] text-white">
+                    <button
+                        class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl w-[114px] h-[52px] items-center text-xl">Clear</button>
+                </div>
+                <div class="card-container">
+
+                </div>
+
+            </div>
+
+
+        </div>
         <!-- card no-5 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/ambulance.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">Ambulance Service</h1>
+                <p class="text-xl">Ambulance</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">1994-999999</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Health</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
+                </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
+                </div>
+            </div>
+        </div>
         <!-- card no-6 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">Women & Child Helpline</h1>
+                <p class="text-xl">Women & Child Helpline</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">109</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Help</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
+                </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
+                </div>
+            </div>
+        </div>
         <!-- card no-7 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">Anti-Corruption Helpline</h1>
+                <p class="text-xl">Anti-Corruption</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">106</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Govt.</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
+                </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
+                </div>
+            </div>
+        </div>
         <!-- card no-8 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">Electricity Helpline</h1>
+                <p class="text-xl">Electricity Outage</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">16216</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Electricity</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
+                </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
+                </div>
+            </div>
+        </div>
         <!-- card no-9 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">Brac Helpline</h1>
+                <p class="text-xl">Brac</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">16445</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">NGO</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
+                </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
+                </div>
+            </div>
+        </div>
         <!-- card no-10 -->
-            <div class="h-[360px] w-[436px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
-                <div class="flex justify-between">
-                    <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
-                        <img class="w-8 h-8" src="./assets/police.png" alt="">
-                    </div>
-                    <div>
-                        <i class="fa-regular fa-heart"></i>
-                    </div>
+        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+            <div class="flex justify-between">
+                <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
+                    <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div class="mt-4">
-                    <h1 class="text-2xl font-bold">Police Helpline Number</h1>
-                    <p class="text-xl">Police</p>
-                </div>
-                <div class="mt-4">
-                    <h1 class="text-3xl font-bold">999</h1>
-                    <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
-                </div>
-                <div class="flex justify-between mt-4">
-                    <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-copy"></i>Copy</button>
-                    </div>
-                    <div class="bg-[#00a63e] rounded-lg">
-                        <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
-                                class="fa-regular fa-phone"></i>Call</button>
-                    </div>
+                <div>
+                    <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
+            <div class="mt-4">
+                <h1 class="text-2xl font-bold">Bangladesh Railway Helpline </h1>
+                <p class="text-xl">Bangladesh Railway</p>
+            </div>
+            <div class="mt-4">
+                <h1 class="text-3xl font-bold">163</h1>
+                <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Travel</p>
+            </div>
+            <div class="flex justify-between mt-4 gap-2">
+                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-copy"></i>Copy</button>
+                </div>
+                <div class="bg-[#00a63e] rounded-lg">
+                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                            class="fa-regular fa-phone"></i>Call</button>
+                </div>
+            </div>
+        </div>
     </div>
 </body>
 
