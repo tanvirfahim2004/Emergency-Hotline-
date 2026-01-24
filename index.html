@@ -5,26 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Emergency Hotline</title>
-    <!-- google fonts link -->
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Hind+Madurai:wght@300;400;500;600;700&display=swap"
-        rel="stylesheet">
     <!-- daisy cdn -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
     <!-- tailwind css -->
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-    <script>
-        tailwind.config = {
-            theme: {
-                extend: {
-                    fontFamily: {
-                        hind: ['"Hind Madurai"', 'sans-serif'],
-                    }
-                }
-            }
-        }
-    </script>
     <!-- font awesome cdn -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
         integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
@@ -44,13 +28,13 @@
         <div class="flex justify-around items-center">
             <div class="w-[130px] h-14 flex justify-center bg-[#41ff6b1a] rounded-3xl items-center gap-3">
                 <div>
-                    <h1 class="font-bold"><span>0</span></h1>
+                    <h1 class="font-bold"><span id="heart-counter">0</span></h1>
                 </div>
                 <img class="h-[20px]" src="./assets/heart.png" alt="">
             </div>
             <div class="w-[130px] h-14 flex justify-center bg-[#41ff6b1a] rounded-3xl items-center gap-3">
                 <div>
-                    <h1 class="font-bold"><span>100</span></h1>
+                    <h1 class="font-bold"><span id="coin-counter">100</span></h1>
                 </div>
                 <img class="h-[20px]" src="./assets/coin.png" alt="">
             </div>
@@ -79,7 +63,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -96,7 +80,7 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn1" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
@@ -108,7 +92,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/police.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -125,7 +109,7 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn2" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
@@ -137,7 +121,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/fire-service.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -154,31 +138,31 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn3" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
             </div>
         </div>
         <!-- card no-4 :History -->
-        <div class="History w-[400px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)] grid row-span-3">
-            <div class="flex justify-between items-center w-[352px] h-[52px] text-xl">
-                <div class="flex items-center">
-                    <i class="fa-regular fa-clock"></i>
-                    <div>
-                        <h1 class="ml-1 font-semibold">Call History</h1>
+        <div
+            class="History w-[400px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)] grid row-span-3">
+            <div class="">
+                <div class="flex justify-between items-center w-[352px] h-[52px] text-xl">
+                    <div class="flex items-center">
+                        <i class="fa-regular fa-clock"></i>
+                        <div>
+                            <h1 class="ml-1 font-semibold">Call History</h1>
+                        </div>
+                    </div>
+                    <div class="bg-[#00a63e] rounded-3xl w-[114px] h-[52px] text-white">
+                        <button id="clear-btn" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl w-[114px] h-[52px] items-center text-xl">Clear</button>
                     </div>
                 </div>
-                <div class="bg-[#00a63e] rounded-3xl w-[114px] h-[52px] text-white">
-                    <button
-                        class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl w-[114px] h-[52px] items-center text-xl">Clear</button>
-                </div>
-                <div class="card-container">
+                <div id="card-container" class="mt-2">
 
                 </div>
-
             </div>
-
 
         </div>
         <!-- card no-5 -->
@@ -187,7 +171,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/ambulance.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -204,7 +188,7 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn5" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
@@ -216,7 +200,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -233,7 +217,7 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn6" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
@@ -245,7 +229,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -262,7 +246,7 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn7" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
@@ -274,7 +258,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -291,7 +275,7 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn8" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
@@ -303,7 +287,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -320,7 +304,7 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn9" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
@@ -332,7 +316,7 @@
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
                 </div>
-                <div>
+                <div class="heart-btn">
                     <i class="fa-regular fa-heart"></i>
                 </div>
             </div>
@@ -349,13 +333,14 @@
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
-                <div class="bg-[#00a63e] rounded-lg">
+                <div id="call-btn10" class="bg-[#00a63e] rounded-lg">
                     <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-phone"></i>Call</button>
                 </div>
             </div>
         </div>
     </div>
+    <script src="./script.js"></script>
 </body>
 
 </html>
