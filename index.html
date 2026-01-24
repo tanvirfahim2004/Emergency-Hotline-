@@ -39,7 +39,7 @@
                 <img class="h-[20px]" src="./assets/coin.png" alt="">
             </div>
             <div class="w-[130px] h-14 bg-[#00a63e] rounded-3xl flex justify-center items-center gap-3">
-                <h1><span class="text-white">2</span></h1>
+                <h1><span id="copy-counter" class="text-white">2</span></h1>
                 <div class="text-white">copy</div>
             </div>
         </div>
@@ -58,7 +58,7 @@
     <!-- main section -->
     <div class="bg-[#f5fff6] grid grid-cols-4 gap-8 px-[60px] py-[48px]">
         <!-- card no-1 -->
-        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
@@ -72,12 +72,12 @@
                 <p class="text-xl">National Emergency</p>
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">999</h1>
+                <h1 class="text-3xl font-bold hotline-no">999</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">All</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn1" class="bg-[#00a63e] rounded-lg">
@@ -87,7 +87,7 @@
             </div>
         </div>
         <!-- card no-2 -->
-        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/police.png" alt="">
@@ -101,12 +101,12 @@
                 <p class="text-xl">Police</p>
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">999</h1>
+                <h1 class="text-3xl font-bold hotline-no">999</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Police</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn2" class="bg-[#00a63e] rounded-lg">
@@ -116,7 +116,7 @@
             </div>
         </div>
         <!-- card no-3 -->
-        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/fire-service.png" alt="">
@@ -130,12 +130,12 @@
                 <p class="text-xl">Fire Service</p>
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">999</h1>
+                <h1 class="text-3xl font-bold hotline-no">999</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Fire</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn3" class="bg-[#00a63e] rounded-lg">
@@ -166,7 +166,7 @@
 
         </div>
         <!-- card no-5 -->
-        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/ambulance.png" alt="">
@@ -180,12 +180,12 @@
                 <p class="text-xl">Ambulance</p>
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">1994-999999</h1>
+                <h1 class="text-3xl font-bold hotline-no">1994-999999</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Health</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn5" class="bg-[#00a63e] rounded-lg">
@@ -195,7 +195,7 @@
             </div>
         </div>
         <!-- card no-6 -->
-        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
@@ -209,12 +209,12 @@
                 <p class="text-xl">Women & Child Helpline</p>
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">109</h1>
+                <h1 class="text-3xl font-bold hotline-no">109</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Help</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn6" class="bg-[#00a63e] rounded-lg">
@@ -224,7 +224,7 @@
             </div>
         </div>
         <!-- card no-7 -->
-        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
@@ -235,15 +235,15 @@
             </div>
             <div class="mt-4">
                 <h1 class="text-2xl font-bold">Anti-Corruption Helpline</h1>
-                <p class="text-xl">Anti-Corruption</p>
+                <p class="text-xl">Anti-Corruption</p>card 
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">106</h1>
+                <h1 class="text-3xl font-bold hotline-no">106</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Govt.</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button  onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn7" class="bg-[#00a63e] rounded-lg">
@@ -253,7 +253,7 @@
             </div>
         </div>
         <!-- card no-8 -->
-        <div class="h-[360px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px] p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
@@ -267,12 +267,12 @@
                 <p class="text-xl">Electricity Outage</p>
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">16216</h1>
+                <h1 class="text-3xl font-bold hotline-no">16216</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Electricity</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn8" class="bg-[#00a63e] rounded-lg">
@@ -282,7 +282,7 @@
             </div>
         </div>
         <!-- card no-9 -->
-        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
@@ -296,12 +296,12 @@
                 <p class="text-xl">Brac</p>
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">16445</h1>
+                <h1 class="text-3xl font-bold hotline-no">16445</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">NGO</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn9" class="bg-[#00a63e] rounded-lg">
@@ -311,7 +311,7 @@
             </div>
         </div>
         <!-- card no-10 -->
-        <div class="h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
+        <div class="card h-[360px]  p-8 bg-[#ffffff] rounded-xl shadow-[0_2px_3px_0px_rgba(0,0,0,0.15)]">
             <div class="flex justify-between">
                 <div class="h-[60px] w-[60px] bg-[#dfefff] flex justify-center items-center ">
                     <img class="w-8 h-8" src="./assets/emergency.png" alt="">
@@ -325,12 +325,12 @@
                 <p class="text-xl">Bangladesh Railway</p>
             </div>
             <div class="mt-4">
-                <h1 class="text-3xl font-bold">163</h1>
+                <h1 class="text-3xl font-bold hotline-no">163</h1>
                 <p class="text-xl bg-[#f2f2f2] w-[79px] h-[37px] rounded-3xl text-center">Travel</p>
             </div>
             <div class="flex justify-between mt-4 gap-2">
-                <div class="bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
-                    <button class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
+                <div class="copy-btn bg-[#ffffff] rounded-lg border-1 border-[#d4d6d5]">
+                    <button onclick="copyHotline(this)" class="btn btn-xs sm:btn-sm md:btn-md lg:btn-lg xl:btn-xl h-10 w-[182px]"><i
                             class="fa-regular fa-copy"></i>Copy</button>
                 </div>
                 <div id="call-btn10" class="bg-[#00a63e] rounded-lg">

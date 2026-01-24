@@ -18,7 +18,10 @@ function setcoin(newcoin){
     const coinNO = document.getElementById("coin-counter");
     coinNO.innerText = newcoin;
 }
-
+function setcopy(copyvalue){
+    const copyid = document.getElementById("copy-counter");
+    copyid.innerText =copyvalue;
+}
 
 
 
@@ -270,3 +273,20 @@ document.getElementById("clear-btn").addEventListener('click',function(){
     const boss=  document.getElementById("card-container");
     boss.innerText = " ";
 })
+
+//copy hotline-no functionality
+function copyHotline(button){
+    const card = button.closest(".card");
+    const hotline = card.querySelector(".hotline-no").innerText;
+    navigator.clipboard.writeText(hotline);
+    alert("Hotline number copied");
+}
+
+// copy-btn increment functionality
+const copys=document.getElementsByClassName("copy-btn");
+for(const copy of copys){
+    copy.addEventListener('click',function(){
+    const copyNo =getinnertext("copy-counter");
+    const copyvalue = copyNo+1;;
+    setcopy(copyvalue);
+})}
